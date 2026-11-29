@@ -8,12 +8,84 @@
 <body>
     <h1 style="text-align: center;">แบบสอบถาม</h1>
     <hr>
-    <form style="text-align: center;">
-        <label>ข้อมูลผู้ตอบแบบสอบถาม</label><br>
-        <label>ชื่อ-นามสกุล</label>
-        <input type="text" name="name"><br>
-        <label>รหัสนักศึกษา</label>
-        <input type="text" name="studentID">
+    <form>
+        <table align="center" style="background-color: bisque;" width="450">
+            <tr>
+                <th colspan="2" style="text-align: left;">ข้อมูลผู้ตอบแบบสอบถาม</th>
+            </tr>
+            <tr>
+                <td style="text-align: left;"><b>ชื่อ-นามสกุล </b></td>
+                <td><input size="44" type="text" name="name" id="name"></td>
+            </tr>
+            <tr>
+                <td style="text-align: left;"><b>รหัสนักศึกษา </b></td>
+                <td><input size="44" type="text" name="name" id="name"></td>
+            </tr>
+            <tr>
+                <td style="text-align: left;"><b>เพศ </b></td>
+                <td><input type= "radio" id="male" name="sex" value="ชาย">ชาย<input type= "radio" id="female" name="sex" value="หญิง">หญิง</td>
+            </tr>
+            <tr>
+                <td style="text-align: left;"><b>สังกัดคณะ</b></td>
+                <td>
+                    <select name="major" id="major">
+                        <option value="science">วิทยาศาสตร์</option>
+                        <option value="comsci">วิทยาการคอมพิวเตอร์</option>
+                        <option value="teach">ครุศาสตร์</option>
+                        <option value="businessmanage">บริหารธุรกิจและการจัดการ</option>
+                        <option value="human">มนุษยสาศตร์</option>
+                        <option value="technologia">เทคโนโลยีอุตสาหกรรม</option>
+                        <option value="plants">เกษตรสาศตร์</option>
+                        <option value="nursing">พยาบาลสาศตร์</option>
+                        <option value="medication">สาธารณสาศตร์</option>
+                        <option value="thaimed">แพทย์แผนไทยและทางเลือก</option>
+                        <option value="law">นิติสาศตร์</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: left;"><b>แม่สีที่ชื่นชอบ</b></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type= "checkbox" id="color" name="color" value="red">สีแดง
+                    <input type= "checkbox" id="color" name="color" value="green">สีเชียว
+                    <input type= "checkbox" id="color" name="color" value="blue">สีน้ำเงิน
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:left;">ผลไม้ที่ชื่นชอบ</td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="mango"> มะม่วง
+                    <input type="checkbox" id="sugarapple"> น้อยหน่า
+                    <input type="checkbox" id="durian"> ทุเรียน
+                    <br>
+                    <input type="checkbox" id="longan"> ลำไย
+                    <input type="checkbox" id="guava"> ฝรั่ง
+                    <input type="checkbox" id="watermelon"> แตงโม
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:left;"><b>อาหารที่ชื่นชอบ</b></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="tomyamkung"> ต้มยำกุ้ง
+                    <input type="checkbox" id="friedeggw/pork"> ไข่เจียวหมูสับ
+                    <input type="checkbox" id="khaakai"> แกงข่าไก่
+                    <br>
+                    <input type="checkbox" id="keawwaan"> แกงเขียวหวานไก่
+                    <input type="checkbox" id="phadthai"> ผัดไทย
+                    <input type="checkbox" id="raadnahmigrob"> ราดหน้าหมี่กรอบ
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center"><input type="submit" value="บันทึก"></td>
+            </tr>
+
+        </table>
     </form>
 </body>
 </html>
